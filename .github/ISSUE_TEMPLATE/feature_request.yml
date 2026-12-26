@@ -1,0 +1,36 @@
+name: Feature request
+description: Suggest an offline improvement to Calendar Alarm.
+title: "Feature: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Describe the use case with synthetic examples. Do not include private events, contact details, credentials, or unredacted screenshots. Security issues belong in private reporting.
+  - type: textarea
+    id: need
+    attributes:
+      label: User need
+      description: What problem would this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+      description: Include expected alarm, reminder, data, and offline behavior where relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Privacy, permissions, and translation impact
+      description: Note any new data, Android permission, or language text that would be needed.
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy check
+      options:
+        - label: This request contains no private event data, personal information, or credentials.
+          required: true
